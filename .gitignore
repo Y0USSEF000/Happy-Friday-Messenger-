@@ -1,0 +1,6 @@
+# Private data: real phone numbers and pywhatkit's send log
+contacts.txt
+PyWhatKit_DB.txt
+.env
+__pycache__/
+*.pyc
