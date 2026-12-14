@@ -1,0 +1,4 @@
+# Copy this file to contacts.txt and put one number per line,
+# in international format (+ and country code). contacts.txt is git-ignored.
++212600000000
++212600000001
